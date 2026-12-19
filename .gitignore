@@ -1,7 +1,7 @@
 # 1. Dependências (pesadas e recriadas com npm install)
 node_modules/
 
-# 2. Segredos e Senhas (NUNCA vão para o GitHub!)
+# 2. 
 .env
 .env.local
 .env.*.local
