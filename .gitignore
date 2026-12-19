@@ -1,0 +1,20 @@
+# 1. Dependências (pesadas e recriadas com npm install)
+node_modules/
+
+# 2. Segredos e Senhas (NUNCA vão para o GitHub!)
+.env
+.env.local
+.env.*.local
+
+# 3. Código compilado pelo TypeScript
+dist/
+build/
+
+# 4. Logs e cache
+npm-debug.log*
+*.log
+
+# 5. Arquivos do sistema operacional e editor
+.DS_Store
+Thumbs.db
+.vscode/
